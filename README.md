@@ -1,4 +1,9 @@
-# Riley Trottier
+<a href="https://rileytrottier.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg">
+    <img src="assets/masthead-light.svg" alt="Riley Trottier, Senior Product Manager at Workday. Building agentic AI for enterprises." width="100%">
+  </picture>
+</a>
 
 Senior Product Manager at Workday, building AI agents for enterprise finance.
 Victoria, BC · [Website](https://rileytrottier.com) · [LinkedIn](https://www.linkedin.com/in/rileytrottier/)
@@ -7,14 +12,54 @@ Before Workday I worked on transit payments for 6M riders at Umo (Cubic Transpor
 
 Outside work I build and ship my own AI apps and tools. Everything below is live or installable.
 
-## Projects
+## Things I've built
 
-| Project | What it is | Built with |
-|---|---|---|
-| [ReflectAI](https://github.com/rileytrottier23/ReflectAI) | Journaling app where Claude writes monthly reports on your entries. Live at [reflectai.net](https://reflectai.net) · [write-up](https://rileytrottier.com/posts/building-reflectai/) | TypeScript |
-| [journal-mcp-server](https://github.com/rileytrottier23/journal-mcp-server) | Remote MCP server with OAuth sign-in, pulled out of ReflectAI so Claude can read and write entries | TypeScript |
-| [OnePage](https://github.com/rileytrottier23/OnePage) | One-screen task manager with AI monthly reports. My first AI build · [write-up](https://rileytrottier.com/posts/onepage-lessons/) | TypeScript |
-| [Personal-Site](https://github.com/rileytrottier23/Personal-Site) | My [website and blog](https://rileytrottier.com) | JavaScript |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://reflectai.net"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/reflectai-dark.webp"><img src="assets/projects/reflectai-light.webp" alt="ReflectAI journal screen with a calendar of past entries and today's entry with a 1 to 10 happiness rating"></picture></a>
+
+### [ReflectAI](https://github.com/rileytrottier23/ReflectAI)
+Journaling app where Claude writes monthly reports on your entries. Live at [reflectai.net](https://reflectai.net) · [write-up](https://rileytrottier.com/posts/building-reflectai/)
+
+<kbd>React</kbd> <kbd>Express</kbd> <kbd>Postgres</kbd> <kbd>Claude API</kbd> <kbd>Railway</kbd>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/rileytrottier23/journal-mcp-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/journal-mcp-server-dark.webp"><img src="assets/projects/journal-mcp-server-light.webp" alt="Example: asked about mood in October, Claude calls the read-only get_mood_summary and search_entries tools"></picture></a>
+
+### [journal-mcp-server](https://github.com/rileytrottier23/journal-mcp-server)
+Remote MCP server with OAuth sign-in, pulled out of ReflectAI so Claude can read and write entries
+
+<kbd>TypeScript</kbd> <kbd>MCP SDK</kbd> <kbd>Zod</kbd> <kbd>OAuth 2.0 + PKCE</kbd>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://onepage-production-a1c7.up.railway.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/onepage-dark.webp"><img src="assets/projects/onepage-light.webp" alt="OnePage home page: The simplest way to manage your tasks"></picture></a>
+
+### [OnePage](https://github.com/rileytrottier23/OnePage)
+One-screen task manager with AI monthly reports. My first AI build · [write-up](https://rileytrottier.com/posts/onepage-lessons/)
+
+<kbd>React</kbd> <kbd>Express</kbd> <kbd>Postgres</kbd> <kbd>Clerk</kbd> <kbd>Railway</kbd>
+</td>
+<td width="50%" valign="top">
+<a href="https://rileytrottier.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/personal-site-dark.webp"><img src="assets/projects/personal-site-light.webp" alt="The rileytrottier.com home page, styled like a newspaper"></picture></a>
+
+### [Personal-Site](https://github.com/rileytrottier23/Personal-Site)
+My [website and blog](https://rileytrottier.com), with diagrams drawn from code at build time
+
+<kbd>Node</kbd> <kbd>Markdown</kbd> <kbd>Railway</kbd> <kbd>Cloudflare</kbd>
+</td>
+</tr>
+</table>
+
+## Latest dispatches
+
+<!-- dispatches:start -->
+- **[Finding Flow While Building with AI](https://rileytrottier.com/posts/building-with-ai-flow-state/)** · Nov 30, 2026
+- **[Agent Skills Moves to a Neutral Home](https://rileytrottier.com/posts/agent-skills-neutral-home/)** · Nov 22, 2026
+- **[Maintaining Your Own Apps as a PM](https://rileytrottier.com/posts/running-my-own-apps/)** · Nov 19, 2026
+<!-- dispatches:end -->
 
 ## Claude skills
 
