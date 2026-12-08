@@ -56,9 +56,9 @@ My [website and blog](https://rileytrottier.com), with diagrams drawn from code 
 ## Latest dispatches
 
 <!-- dispatches:start -->
+- **[Building a Claude Inbox](https://rileytrottier.com/posts/building-a-claude-inbox/)** · Dec 7, 2026
 - **[Finding Flow While Building with AI](https://rileytrottier.com/posts/building-with-ai-flow-state/)** · Nov 30, 2026
 - **[Agent Skills Moves to a Neutral Home](https://rileytrottier.com/posts/agent-skills-neutral-home/)** · Nov 22, 2026
-- **[Maintaining Your Own Apps as a PM](https://rileytrottier.com/posts/running-my-own-apps/)** · Nov 19, 2026
 <!-- dispatches:end -->
 
 ## Claude skills
